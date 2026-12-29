@@ -10,8 +10,8 @@ def load_raw():
 
 
 def save_processed(df):
-    df.to_csv(config.PROCESSED_FILE, index=False)
+    df.to_csv(config.PROCESSED_DIR / config.PROCESSED_FILE, index=False)
 
 
 def load_processed():
-    return pd.read_csv(config.PROCESSED_FILE, parse_dates=["Date"])
+    return pd.read_csv(config.PROCESSED_DIR / config.PROCESSED_FILE, parse_dates=["Date"])
